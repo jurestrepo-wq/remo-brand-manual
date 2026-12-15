@@ -66,6 +66,7 @@ Todo texto, del informe extenso al párrafo suelto, sigue tres momentos.
 - **Fórmulas retóricas.** Sin construcciones «no es X, es Y», sin preguntas retóricas, sin adjetivación evaluativa como «contundente», «robusto» o «potente».
 - **Comentarios internos.** Sin referencias a expedientes, herramientas, versiones de archivo, convenciones de estado, códigos de documento, identificadores de fuente ni rastros del proceso de elaboración.
 - **Emoji.** Nunca.
+- **Rastros internos y de IA en piezas publicadas.** Regla inquebrantable REMO-PUB-001 (`publicacion-sin-rastros.md`): sin comentarios internos, rastros de IA, lead text, encabezados o footers de IA, aclaraciones, notificaciones ni textos de uso frecuente de la IA.
 
 ## 5. Títulos
 
@@ -194,6 +195,7 @@ La página se compone con una sola cadencia vertical y con el blanco repartido, 
 - El cuerpo relaciona variables con evidencia y el cierre expresa respaldo, respaldo parcial, refutación o evidencia insuficiente.
 - El orden va de lo general a lo particular y la numeración respeta la jerarquía.
 - Ningún párrafo describe el documento ni glosa lo que permite o restringe.
+- La pieza cumple REMO-PUB-001: sin comentarios internos, rastros de IA, lead text, encabezados o footers de IA, aclaraciones, notificaciones ni textos de uso frecuente de la IA.
 - Ningún título es una frase con gancho.
 - Ninguna frase cierra con sentencia o aforismo.
 - Ningún guion ni punto medio sustituye una coma, dos puntos o punto y coma.
