@@ -45,6 +45,7 @@
     "No reconstruir el isotipo; derivarlo del logo vectorizado.",
     "No deformar, rotar, sombrear ni recolorear el logo fuera de la paleta aprobada.",
     "Marcar como pendiente de validacion directiva cualquier dato no confirmado.",
+    "REGLA INQUEBRANTABLE REMO-PUB-001: toda publicación (web, blog, newsletter, redes, presentaciones, documentos) sale sin comentarios internos, rastros de IA, lead text, encabezados o footers de IA, aclaraciones, notificaciones ni textos de uso frecuente de la IA. Leer guidelines/publicacion-sin-rastros.md.",
     "Leer guidelines/estilo-de-escritura.md antes de todo texto o pieza visual; la norma 2.4 integra la revisión 2.2 del usuario y el pensamiento complejo.",
     "Leer guidelines/experiencia-productos-informes.md para todo desarrollo e informe REMO; aplicar BRAND-EXPERIENCE-1.0.0 y verificar exportaciones.",
     "Leer guidelines/presentaciones.md antes de toda presentación REMO; aplicar BRAND-PRESENTATIONS-1.0.0 y completar la auditoría final obligatoria por entrega.",
