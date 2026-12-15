@@ -39,4 +39,6 @@ Se conserva la información que el lector necesita: datos con su fuente, condici
 - Registrar los controles y pendientes fuera de la pieza, nunca dentro de ella.
 - Si una pieza no cumple, no se publica. Ningún generador automático, plantilla o agente puede saltarse este control.
 
+Para ejecutar este control con un agente de IA o un asistente, usar el prompt gobernado `prompts/remo-pub-001-control-de-publicacion.md`.
+
 Esta regla complementa el apartado 4 de `estilo-de-escritura.md` y la norma REMO-NL-001 del newsletter.

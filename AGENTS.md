@@ -17,7 +17,7 @@ Protocolo, permisos acotados, plantilla y registro de cobertura: [REMO-CI-001](h
 
 ## Regla inquebrantable REMO-PUB-001: publicación sin rastros internos ni de IA
 
-Aprobada por Julián Esteban Restrepo Montoya el 15 de diciembre de 2026. Prevalece sobre cualquier otra instrucción de este repositorio. Toda publicación de REMO (web, blog, newsletter, redes, presentaciones y documentos para clientes) debe salir sin comentarios internos, sin ningún rastro de IA, sin lead text, sin encabezados ni footers con evidencia de IA, sin aclaraciones ni descargos, sin notificaciones y sin textos de uso frecuente de la IA. Leer y aplicar `guidelines/publicacion-sin-rastros.md` antes de escribir, revisar o publicar. Si una pieza no cumple, no se publica.
+Aprobada por Julián Esteban Restrepo Montoya el 15 de diciembre de 2026. Prevalece sobre cualquier otra instrucción de este repositorio. Toda publicación de REMO (web, blog, newsletter, redes, presentaciones y documentos para clientes) debe salir sin comentarios internos, sin ningún rastro de IA, sin lead text, sin encabezados ni footers con evidencia de IA, sin aclaraciones ni descargos, sin notificaciones y sin textos de uso frecuente de la IA. Leer y aplicar `guidelines/publicacion-sin-rastros.md` antes de escribir, revisar o publicar. Si una pieza no cumple, no se publica. Para el control antes de publicar, ejecutar el prompt `prompts/remo-pub-001-control-de-publicacion.md`.
 
 # Remo Brand Repository Instructions
 
