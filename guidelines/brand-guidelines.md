@@ -53,3 +53,7 @@ Control obligatorio: revisar el guion y textos antes de generar; revisar transcr
 ## Identidad vocal institucional
 
 Desde el 24 de diciembre de 2026, toda locución, narración y lectura sonora oficial de REMO utiliza **Anyelo** de ElevenLabs, voz masculina paisa de Medellín. Aplicar la norma obligatoria [REMO-VOZ-001](../AGENTS.md#voz-sonora-institucional-remo-voz-001-anyelo), comprobar el perfil exacto y la inteligibilidad antes de aceptar. El estilo escrito sigue la norma 2.4; cualquier excepción de voz oficial exige aprobación expresa.
+
+## Producción audiovisual obligatoria
+
+Aplicar [REMO-AV-001](produccion-audiovisual.md): continuidad de Anyelo, montaje subordinado al fraseo, profundidad visual con identidad de marca y auditoría integral antes de declarar final.

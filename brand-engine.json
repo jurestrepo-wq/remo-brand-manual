@@ -51,7 +51,8 @@
     "Leer guidelines/presentaciones.md antes de toda presentación REMO; aplicar BRAND-PRESENTATIONS-1.0.0 y completar la auditoría final obligatoria por entrega.",
     "Aplicar guidelines/pensamiento-causal-explicacion.md como estilo de pensamiento y explicación; adaptar la voz a cada marca.",
     "Aplicar REMO-VIS-001: imágenes, componentes y wireframes con contornos curvos y esquinas claramente redondeadas; sin marcos con vértices rectos. Leer guidelines/formas-curvas-wireframes.md.",
-    "REMO-VOZ-001: utilizar Anyelo de ElevenLabs en toda voz sonora oficial de REMO; verificar identidad, guion y escucha antes de publicar. No sustituir automáticamente."
+    "REMO-VOZ-001: utilizar Anyelo de ElevenLabs en toda voz sonora oficial de REMO; verificar identidad, guion y escucha antes de publicar. No sustituir automáticamente.",
+    "REMO-AV-001: producción audiovisual con voz maestra continua Anyelo, montaje al fraseo, profundidad visual en fondos narrativos y revisión integral obligatoria. Leer guidelines/produccion-audiovisual.md."
   ],
   "writingStyle": {
     "version": "2.4",
@@ -448,5 +449,23 @@
     "qualityGate": "escucha real, guion literal, inteligibilidad, naturalidad, sincronización; sin aprobación perceptual no publicar",
     "exceptions": "autorización expresa de Dirección; preservar testimonios reales y casting de otras marcas",
     "noAutomaticSpend": true
+  },
+  "audiovisualProduction": {
+    "id": "REMO-AV-001",
+    "version": "1.0.0",
+    "status": "APPROVED_MANDATORY",
+    "approvedOn": "2026-12-24",
+    "approvedBy": "Julián Esteban Restrepo Montoya",
+    "canonicalPath": "guidelines/produccion-audiovisual.md",
+    "scope": "Videos REMO nuevos y versiones intervenidas",
+    "voiceRule": "REMO-VOZ-001",
+    "continuousMasterVoice": true,
+    "montageFollowsSpeech": true,
+    "noArtificialSlidePauses": true,
+    "visualDepthRequired": true,
+    "flatBackgroundException": "Función de datos, proceso, accesibilidad o transición justificada",
+    "geometryRule": "REMO-VIS-001",
+    "mandatoryGate": "Inspección por escena y escucha íntegra; HOLD ante incumplimiento o evidencia crítica pendiente",
+    "learning": "AV-LEARN-1.0 / REMO-CI-001"
   }
 }
