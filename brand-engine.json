@@ -50,7 +50,8 @@
     "Leer guidelines/experiencia-productos-informes.md para todo desarrollo e informe REMO; aplicar BRAND-EXPERIENCE-1.0.0 y verificar exportaciones.",
     "Leer guidelines/presentaciones.md antes de toda presentación REMO; aplicar BRAND-PRESENTATIONS-1.0.0 y completar la auditoría final obligatoria por entrega.",
     "Aplicar guidelines/pensamiento-causal-explicacion.md como estilo de pensamiento y explicación; adaptar la voz a cada marca.",
-    "Aplicar REMO-VIS-001: imágenes, componentes y wireframes con contornos curvos y esquinas claramente redondeadas; sin marcos con vértices rectos. Leer guidelines/formas-curvas-wireframes.md."
+    "Aplicar REMO-VIS-001: imágenes, componentes y wireframes con contornos curvos y esquinas claramente redondeadas; sin marcos con vértices rectos. Leer guidelines/formas-curvas-wireframes.md.",
+    "REMO-VOZ-001: utilizar Anyelo de ElevenLabs en toda voz sonora oficial de REMO; verificar identidad, guion y escucha antes de publicar. No sustituir automáticamente."
   ],
   "writingStyle": {
     "version": "2.4",
@@ -423,5 +424,29 @@
       "recortes",
       "exportación"
     ]
+  },
+  "institutionalAudioVoice": {
+    "id": "REMO-VOZ-001",
+    "version": "1.0.0",
+    "status": "APPROVED_MANDATORY",
+    "approvedOn": "2026-12-24",
+    "approvedBy": "Julián Esteban Restrepo Montoya",
+    "provider": "ElevenLabs",
+    "catalogName": "Anyelo",
+    "catalogAliases": [
+      "anyelo 1",
+      "Ángelo"
+    ],
+    "publicVoiceId": "QGiPma5r94GQsA2OFYoU",
+    "language": "es-CO",
+    "accent": "paisa de Medellín",
+    "delivery": "masculina, cálida, conversacional, natural",
+    "scope": "locuciones, narraciones, lectura sonora de textos institucionales y anuncios hablados de REMO",
+    "canonicalPath": "AGENTS.md#voz-sonora-institucional-remo-voz-001-anyelo",
+    "noSubstitution": true,
+    "whenUnavailable": "HOLD, solicitar decisión",
+    "qualityGate": "escucha real, guion literal, inteligibilidad, naturalidad, sincronización; sin aprobación perceptual no publicar",
+    "exceptions": "autorización expresa de Dirección; preservar testimonios reales y casting de otras marcas",
+    "noAutomaticSpend": true
   }
 }
