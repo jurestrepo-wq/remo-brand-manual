@@ -49,3 +49,7 @@ Aplicar [REMO-VIS-001](formas-curvas-wireframes.md), aprobada el 24 de octubre d
 En la voz institucional de REMO se utiliza **«operación y coordinación logística internacional»**. No presentar a REMO como prestador de «gestión aduanera», ni usar «gestionar aduanera», «gestión aduanera» o formulaciones equivalentes que atribuyan directamente esa actividad a REMO. No sustituir un rol regulado por una promesa implícita. Conservar la precisión de los documentos técnicos, referencias regulatorias, contratos, nombres oficiales y citas literales; esta norma editorial no altera obligaciones de cumplimiento, responsabilidades ni las decisiones del REMO Strategic System ACTIVE.
 
 Control obligatorio: revisar el guion y textos antes de generar; revisar transcripciones, subtítulos y textos visibles antes de aprobar, entregar o publicar. Si se detecta una expresión prohibida, corregir el texto y regenerar únicamente el material afectado dentro de las autorizaciones correspondientes. No dar por aprobada una versión corregida hasta verificarla. No aplicar esta regla a otras marcas.
+
+## Identidad vocal institucional
+
+Desde el 24 de diciembre de 2026, toda locución, narración y lectura sonora oficial de REMO utiliza **Anyelo** de ElevenLabs, voz masculina paisa de Medellín. Aplicar la norma obligatoria [REMO-VOZ-001](../AGENTS.md#voz-sonora-institucional-remo-voz-001-anyelo), comprobar el perfil exacto y la inteligibilidad antes de aceptar. El estilo escrito sigue la norma 2.4; cualquier excepción de voz oficial exige aprobación expresa.
