@@ -99,3 +99,8 @@ La voz oficial sonora masculina de REMO es **Anyelo** (Ángelo, según la denomi
 ## REMO-AV-001: continuidad vocal y profundidad visual (obligatorio)
 
 Aplicar [REMO-AV-001 v1.0.0](https://github.com/jurestrepo-wq/remo-brand-manual/blob/main/guidelines/produccion-audiovisual.md), aprobada por Julián el 24-12-2026. Para todo video REMO, recuperar la fuente vigente y AV-LEARN-1.0. Conservar REMO-VOZ-001 (Anyelo exacto, ID público `QGiPma5r94GQsA2OFYoU`); locución maestra conversacional continua, sin silencios artificiales entre láminas; montar imagen y subtítulos al fraseo. Exigir fondos narrativos con profundidad perceptible (capas, iluminación, textura sobria o movimiento motivado), paleta y formas curvas oficiales, contraste y legibilidad; fondo plano solo por función justificada. Antes de declarar final conforme, inspeccionar cada escena y escuchar completa la exportación, revisar naturalidad, inteligibilidad y sincronía aplicable, corregir y reinspeccionar; incumplimiento o control crítico no probado = HOLD, no aprobación por puntaje. Registrar aprendizajes en GitHub. No alterar permisos, estrategia ni otras marcas; no sustituir Anyelo ni gastar/publicar automáticamente.
+
+
+## Professional Writing Operating System (PWOS 1.0.0)
+
+Antes de crear, revisar o adaptar textos pertinentes al alcance vigente, leer [PWOS](skills/professional-writing-operating-system/SKILL.md) y seleccionar los módulos editoriales necesarios, con el perfil REMO. Aplicar intención, evidencia, arquitectura, edición, auditoría de salida exacta y aprendizaje verificable. No reemplaza la autoridad, controles, manuales, aprobaciones, fases ni presupuesto del proyecto. No habilita publicación ni certifica resultados. 
