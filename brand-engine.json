@@ -470,7 +470,7 @@
   },
   "commercialBudgets": {
     "id": "REMO-PRE-001",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "effectiveDate": "2026-12-29",
     "scope": "Presupuestos REMO nuevos y revisados",
     "canonicalPath": "guidelines/brand-guidelines.md#presupuestos-de-remo",
@@ -479,6 +479,27 @@
     "courierServiceLabel": "courier internacional",
     "mapForTransportRoutes": true,
     "breakdownPerShipment": true,
-    "validateExportedDocument": true
+    "validateExportedDocument": true,
+    "defaultPages": 2,
+    "allowTableContinuation": true,
+    "sectionOrder": [
+      "routeAndClient",
+      "shipmentData",
+      "costsByShipment",
+      "conditions",
+      "finalSummary",
+      "signature"
+    ],
+    "declaredValueOnlyInShipmentData": true,
+    "showCalculationSteps": false,
+    "showCostsByReference": false,
+    "showSchedulingRequest": false,
+    "showRouteReferenceCaption": false,
+    "showManufacturerHeading": false,
+    "summaryComponents": [
+      "logistics",
+      "insuranceWithVAT",
+      "destinationTaxes"
+    ]
   }
 }

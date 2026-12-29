@@ -2,7 +2,7 @@
 
 ## Presupuestos de REMO
 
-**REMO-PRE-001 v1.0.0 | 29 de diciembre de 2026**
+**REMO-PRE-001 v1.1.0 | 29 de diciembre de 2026**
 Instrucción de Dirección para todos los presupuestos nuevos y revisados. Aplica a las plantillas, al documento, a los adjuntos y a los mensajes que los acompañan.
 
 ### Lenguaje
@@ -10,12 +10,23 @@ Instrucción de Dirección para todos los presupuestos nuevos y revisados. Aplic
 - Titular **Presupuesto** y precisar el servicio y la ruta. Usar «presupuesto» en el cuerpo, asunto, encabezados, pies, nombre de archivo y título del PDF. Ejemplo de archivo: `REMO_Presupuesto_Courier_Origen_Destino.pdf`. Evitar «propuesta económica» como nombre del documento. Conservar los términos originales en soportes, citas literales y campos técnicos internos.
 - Distinguir la modalidad de quien presta el servicio. Escribir **courier internacional** si esa es la modalidad confirmada y **aerolínea** al referirse al transportador aéreo. Ejemplo: «Antes de reservar, confirmaremos con la aerolínea las condiciones de transporte». Evitar «operador courier» en el presupuesto. Si intervienen un agente de destino o una empresa de mensajería, identificar su función real. No atribuir sus obligaciones a la aerolínea ni extender esa denominación al transporte marítimo o terrestre.
 
-### Lectura del presupuesto
+### Estructura comercial obligatoria
 
-1. Presentar destinatario, fecha, moneda, ruta, modalidad, cantidad de despachos, alcance y total estimado del servicio con los tributos incluidos en el presupuesto. Para un transporte con origen y destino, incluir un mapa legible con ambos puntos y sentido del recorrido. Identificar como referencia el trazado ilustrativo. Evitar escalas, terminales o itinerarios sin soporte. Si faltan ubicaciones, solicitar el dato. Si el servicio carece de ruta, omitir el mapa.
-2. Mostrar cada despacho por separado, incluso cuando se repita la referencia. Partir del valor declarado cuando corresponda. Desglosar transporte, manejo, documentación, trámites, entrega, tributos y seguro según el alcance. Distinguir el valor en destino del importe que debe pagar el cliente por la operación. Un dato pendiente permanece identificado como tal.
-3. Explicar vigencia, pago, condiciones de entrega, exclusiones y datos necesarios para continuar. Separar estimaciones de importes confirmados. Reservar costos de compra, márgenes, comentarios y trazabilidad interna para la versión de trabajo.
-4. Aplicar logotipo oficial, paleta, Baloo Da 2 y Poppins. Revisar el PDF exportado página por página, incluido el mapa, las tablas, el nombre y los metadatos. Conciliar el resumen con cada liquidación siguiendo el [procedimiento de presupuestos](https://github.com/jurestrepo-wq/remo-presupuestos/blob/main/skill/remo-presupuestos/SKILL.md).
+Usar dos páginas como formato base para los presupuestos de transporte. Si el volumen de datos exige más espacio, continuar las tablas con sus encabezados sin reducir la legibilidad. Mantener la secuencia y cerrar una sola vez. Para servicios sin ruta o sin mercancía, omitir exclusivamente los campos que no correspondan.
+
+**Página 1. Ruta, destinatario y mercancía**
+
+1. Abrir con el logotipo oficial, Presupuesto, fecha, paginación, modalidad y ruta. Situar primero el mapa junto a empresa, contacto, correo y punto de entrega, con las restricciones pendientes. Mostrar el sentido del recorrido sin la leyenda «Ruta de referencia». No inventar escalas, horarios o accesos. Si falta una ubicación necesaria, solicitarla.
+2. A continuación, titular **Datos de la mercancía por despacho**. Incluir una fila por envío, incluso con referencias repetidas. Mostrar número, referencia, dimensiones con unidad, peso bruto, volumen, peso volumétrico cuando aplique y valor declarado con moneda. Totalizar cantidades y magnitudes aditivas. Indicar peso cobrable y si el peso bruto se encuentra pendiente de verificación. Omitir rótulos de fabricante innecesarios.
+3. El valor declarado pertenece únicamente a esta ficha. Nunca sumarlo a los costos del servicio, reproducirlo como rubro económico ni mostrar un total de mercancía más operación. Omitir la frase «Estos valores son informativos y no se cobran». La primera página queda sin precios del servicio, tabla de costos por referencia, resumen de cobro ni solicitud de programación.
+
+**Página 2. Costos, condiciones y cierre**
+
+1. Titular **Costos de cada despacho**. Indicar moneda y vincular las referencias con los mismos números de envío. Usar conceptos por fila, una columna por despacho y un total por concepto. Cerrar la matriz con los totales individuales y el consolidado. Distinguir tributos de la gestión de su pago y seguro de su IVA cuando apliquen.
+2. En **Condiciones del presupuesto**, presentar de forma breve vigencia, reserva, pago, alcance, exclusiones y ajustes aplicables. Identificar estimaciones y asuntos pendientes. No incluir las secciones «Qué incluyen los cargos», «Costos por referencia» ni «Para programar los envíos». Reservar para uso interno fórmulas, operaciones de cubicación, conversiones, mínimos del seguro, costos de compra, márgenes y notas de revisión. Conservar las condiciones contractuales necesarias.
+3. Colocar **Total estimado** como último bloque comercial, inmediatamente antes de la firma. Mostrar el número de envíos, moneda e importe destacado y su desglose en servicios logísticos, seguro con IVA y tributos del destino cuando correspondan. Este desglose explica el total de la matriz y no genera un cargo adicional. Cerrar con la firma y los datos de contacto de REMO.
+
+Aplicar logotipo oficial, paleta, Baloo Da 2 y Poppins. Revisar el PDF exportado página por página y conciliarlo con el [procedimiento de presupuestos](https://github.com/jurestrepo-wq/remo-presupuestos/blob/main/skill/remo-presupuestos/SKILL.md). La estructura prevalece sobre el resumen inicial genérico de otros informes.
 
 **Comprobación editorial.** Al corregir el lenguaje, conservar cifras y condiciones autorizadas. Al cambiar de modalidad, volver a validar el alcance y las tarifas. La corrección editorial por sí sola no valida la operación.
 
