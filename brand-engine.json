@@ -467,5 +467,18 @@
     "geometryRule": "REMO-VIS-001",
     "mandatoryGate": "Inspección por escena y escucha íntegra; HOLD ante incumplimiento o evidencia crítica pendiente",
     "learning": "AV-LEARN-1.0 / REMO-CI-001"
+  },
+  "commercialBudgets": {
+    "id": "REMO-PRE-001",
+    "version": "1.0.0",
+    "effectiveDate": "2026-12-29",
+    "scope": "Presupuestos REMO nuevos y revisados",
+    "canonicalPath": "guidelines/brand-guidelines.md#presupuestos-de-remo",
+    "documentLabel": "Presupuesto",
+    "airCarrierLabel": "aerolínea",
+    "courierServiceLabel": "courier internacional",
+    "mapForTransportRoutes": true,
+    "breakdownPerShipment": true,
+    "validateExportedDocument": true
   }
 }

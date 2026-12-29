@@ -1,5 +1,24 @@
 # Lineamientos de marca
 
+## Presupuestos de REMO
+
+**REMO-PRE-001 v1.0.0 | 29 de diciembre de 2026**
+Instrucción de Dirección para todos los presupuestos nuevos y revisados. Aplica a las plantillas, al documento, a los adjuntos y a los mensajes que los acompañan.
+
+### Lenguaje
+
+- Titular **Presupuesto** y precisar el servicio y la ruta. Usar «presupuesto» en el cuerpo, asunto, encabezados, pies, nombre de archivo y título del PDF. Ejemplo de archivo: `REMO_Presupuesto_Courier_Origen_Destino.pdf`. Evitar «propuesta económica» como nombre del documento. Conservar los términos originales en soportes, citas literales y campos técnicos internos.
+- Distinguir la modalidad de quien presta el servicio. Escribir **courier internacional** si esa es la modalidad confirmada y **aerolínea** al referirse al transportador aéreo. Ejemplo: «Antes de reservar, confirmaremos con la aerolínea las condiciones de transporte». Evitar «operador courier» en el presupuesto. Si intervienen un agente de destino o una empresa de mensajería, identificar su función real. No atribuir sus obligaciones a la aerolínea ni extender esa denominación al transporte marítimo o terrestre.
+
+### Lectura del presupuesto
+
+1. Presentar destinatario, fecha, moneda, ruta, modalidad, cantidad de despachos, alcance y total estimado del servicio con los tributos incluidos en el presupuesto. Para un transporte con origen y destino, incluir un mapa legible con ambos puntos y sentido del recorrido. Identificar como referencia el trazado ilustrativo. Evitar escalas, terminales o itinerarios sin soporte. Si faltan ubicaciones, solicitar el dato. Si el servicio carece de ruta, omitir el mapa.
+2. Mostrar cada despacho por separado, incluso cuando se repita la referencia. Partir del valor declarado cuando corresponda. Desglosar transporte, manejo, documentación, trámites, entrega, tributos y seguro según el alcance. Distinguir el valor en destino del importe que debe pagar el cliente por la operación. Un dato pendiente permanece identificado como tal.
+3. Explicar vigencia, pago, condiciones de entrega, exclusiones y datos necesarios para continuar. Separar estimaciones de importes confirmados. Reservar costos de compra, márgenes, comentarios y trazabilidad interna para la versión de trabajo.
+4. Aplicar logotipo oficial, paleta, Baloo Da 2 y Poppins. Revisar el PDF exportado página por página, incluido el mapa, las tablas, el nombre y los metadatos. Conciliar el resumen con cada liquidación siguiendo el [procedimiento de presupuestos](https://github.com/jurestrepo-wq/remo-presupuestos/blob/main/skill/remo-presupuestos/SKILL.md).
+
+**Comprobación editorial.** Al corregir el lenguaje, conservar cifras y condiciones autorizadas. Al cambiar de modalidad, volver a validar el alcance y las tarifas. La corrección editorial por sí sola no valida la operación.
+
 ## Experiencia de productos e informes
 
 La [norma de experiencia 1.0.0](experiencia-productos-informes.md), del 4 de octubre de 2026, aplica a todos los desarrollos y entregables de REMO. **Lo complejo lo hacemos simple:** experiencia minimalista, intuitiva, visual y gamificada, con rigurosidad técnica y científica y profundidad accesible por capas.
