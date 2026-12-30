@@ -7,12 +7,12 @@ Instrucción de Dirección para todos los presupuestos nuevos y revisados. Aplic
 
 ### Lenguaje
 
-- Titular **Presupuesto** y precisar el servicio y la ruta. Usar «presupuesto» en el cuerpo, asunto, encabezados, pies, nombre de archivo y título del PDF. Ejemplo de archivo: `REMO_Presupuesto_Courier_Origen_Destino.pdf`. Evitar «propuesta económica» como nombre del documento. Conservar los términos originales en soportes, citas literales y campos técnicos internos.
+- Titular **Presupuesto** y precisar el servicio y la ruta. Usar «presupuesto» en el cuerpo, asunto, encabezados, pies, nombre de archivo y título visible del PDF. No crear un título interno ni otros metadatos editoriales opcionales para superar el validador; aplicar [REMO-PUB-001](publicacion-sin-rastros.md#4-archivos-comerciales-y-metadatos). Ejemplo de archivo: `REMO_Presupuesto_Courier_Origen_Destino.pdf`. Evitar «propuesta económica» como nombre del documento. Conservar los términos originales en soportes, citas literales y campos técnicos internos.
 - Distinguir la modalidad de quien presta el servicio. Escribir **courier internacional** si esa es la modalidad confirmada y **aerolínea** al referirse al transportador aéreo. Ejemplo: «Antes de reservar, confirmaremos con la aerolínea las condiciones de transporte». Evitar «operador courier» en el presupuesto. Si intervienen un agente de destino o una empresa de mensajería, identificar su función real. No atribuir sus obligaciones a la aerolínea ni extender esa denominación al transporte marítimo o terrestre.
 
 ### Estructura comercial obligatoria
 
-Usar dos páginas como formato base para los presupuestos de transporte. Si el volumen de datos exige más espacio, continuar las tablas con sus encabezados sin reducir la legibilidad. Mantener la secuencia y cerrar una sola vez. Para servicios sin ruta o sin mercancía, omitir exclusivamente los campos que no correspondan.
+Usar dos páginas como formato base para los presupuestos de transporte. Si el volumen de datos exige más espacio, continuar las tablas con sus encabezados sin reducir la legibilidad. Mantener la secuencia y cerrar una sola vez. Para estudios y servicios profesionales sin ruta ni mercancía, emplear una estructura comercial simple, proporcional al alcance, con destinatario, servicio, frentes, entregables, condiciones, valor y firma; omitir campos logísticos y paginación innecesaria.
 
 **Página 1. Ruta, destinatario y mercancía**
 
@@ -28,7 +28,7 @@ Usar dos páginas como formato base para los presupuestos de transporte. Si el v
 
 Aplicar logotipo oficial, paleta, Baloo Da 2 y Poppins. Revisar el PDF exportado página por página y conciliarlo con el [procedimiento de presupuestos](https://github.com/jurestrepo-wq/remo-presupuestos/blob/main/skill/remo-presupuestos/SKILL.md). La estructura prevalece sobre el resumen inicial genérico de otros informes.
 
-**Comprobación editorial.** Al corregir el lenguaje, conservar cifras y condiciones autorizadas. Al cambiar de modalidad, volver a validar el alcance y las tarifas. La corrección editorial por sí sola no valida la operación.
+**Comprobación editorial y técnica.** Aplicar REMO-PUB-001 antes de cada entrega. Revisar la exportación final, comentarios, metadatos editoriales opcionales y texto visible; mantener el informe de control fuera del presupuesto. Al corregir el lenguaje, conservar cifras y condiciones autorizadas. Al cambiar de modalidad, volver a validar el alcance y las tarifas. La corrección editorial por sí sola no valida la operación.
 
 ## Experiencia de productos e informes
 
