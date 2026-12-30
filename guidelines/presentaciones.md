@@ -9,6 +9,11 @@ changeId: BRAND-PRESENTATIONS-1.0.0
 
 ## Aplicación obligatoria
 
+**REMO-PRES-TIT-001 · 29 de diciembre de 2026.** Antes de diseñar, clasificar el propósito y fijar los títulos nominales en un guion externo. En un catálogo de proveedores para cliente, cada ficha presenta el nombre del producto como título, los proveedores como nombres independientes y fotografías o marcas verificadas. Excluir explicaciones, instrucciones, pasos, recomendaciones y CTA de venta. Separar el mapa, los antecedentes comerciales y el directorio cuando correspondan. La introducción institucional y el cierre de venta solo aplican si forman parte del encargo. Esta regla prevalece sobre los valores predeterminados del flujo comercial. Mantener los controles de marca, veracidad, accesibilidad y publicación.
+
+Comparar cada título con el guion previo y leerlo aislado. «Cinta de enmascarar» identifica el producto. «Cómo elegir la cinta» y «Dos proveedores ofrecen cinta» se rechazan. Verificar por separado el vínculo entre cada imagen, producto y empresa. Conservar los soportes, hallazgos y datos de producción fuera de la pieza. Repetir el control en cada exportación.
+
+
 Toda presentación REMO, nueva o modificada, exige leer esta guía antes de definir el guion o diseñar y completar la auditoría final antes de entregar. Complementa el [estilo editorial 2.3](estilo-de-escritura.md), la [experiencia de productos e informes](experiencia-productos-informes.md) y los activos de [brand-engine.json](../brand-engine.json).
 
 El criterio corresponde a presentaciones de estilo TED Talks: explicación oral clara, humana, visual y progresiva, con una idea central por lámina. La referencia describe una forma de comunicación; no implica afiliación, acreditación ni uso de la identidad visual de TED.
