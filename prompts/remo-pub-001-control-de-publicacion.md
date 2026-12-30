@@ -1,8 +1,9 @@
 ---
 title: Prompt gobernado de control de publicación REMO-PUB-001
 code: PROMPT-REMO-PUB-001
-version: 1.0.0
+version: 1.0.1
 date: 2026-12-15
+updated: 2026-12-30
 status: READY_TO_USE
 owner: Julián Esteban Restrepo Montoya
 rule: guidelines/publicacion-sin-rastros.md
@@ -11,7 +12,7 @@ method: skill create-prompts 2.2.0 (REMO, ACLARA, AVANZA, VERIFICA, AUDITA)
 
 # Prompt gobernado de control de publicación (REMO-PUB-001)
 
-Este archivo convierte la regla inquebrantable REMO-PUB-001 en un prompt que cualquier agente o asistente debe ejecutar antes de publicar una pieza de REMO. La sección 4 es el prompt; las demás secciones documentan su diseño y su auditoría.
+Este archivo convierte la regla inquebrantable REMO-PUB-001 en un prompt que cualquier agente o asistente debe ejecutar antes de entregar o publicar una pieza de REMO. La sección 4 es el prompt; las demás secciones documentan su diseño y su auditoría original del 15 de diciembre. La revisión del 30 de diciembre incorpora la precisión de Dirección sobre controles técnicos de archivos y aplicación anterior a la entrega; las métricas de diseño anteriores son históricas, no certifican la nueva revisión.
 
 ## 1. Ficha de claridad y diseño
 
@@ -164,22 +165,27 @@ Declara que la independencia es funcional y simulada.
 2. Requisitos atómicos:
    REQ-01 sin C1 · REQ-02 sin C2 · REQ-03 sin C3 · REQ-04 sin C4 · REQ-05 sin C5 · REQ-06 sin C6 ·
    REQ-07 sin C7 · REQ-08 sin C8 · REQ-09 información necesaria conservada · REQ-10 voz y estilo REMO ·
-   REQ-11 título, H1, meta y enlaces válidos · REQ-12 llamado a la acción con destino real ·
+   REQ-11 título visible, H1, meta pública y enlaces válidos cuando apliquen · REQ-12 llamado a la acción con destino real ·
    REQ-13 datos con fuente o reportados · REQ-14 Parte 1 sin rastros de la Parte 2 ·
    REQ-15 todos los idiomas y superficies revisados (cuerpo, pies de imagen, alt, botones, footer, metadatos) ·
-   REQ-16 publicación no ejecutada sin H3.
+   REQ-16 publicación no ejecutada sin H3 · REQ-17 archivo final sin metadatos editoriales opcionales,
+   comentarios ni contenido interno oculto; conservar datos técnicos necesarios y procedencia obligatoria.
 3. Matriz: REQ → ubicación en la pieza → evidencia → prueba → resultado → hallazgo → corrección → reauditoría.
 4. Pruebas: búsqueda literal de las frases de C2 y equivalentes en cada idioma; lectura completa en voz del
    lector; comparación original frente a final para confirmar que no se perdió información necesaria;
    revisión de pies de imagen, textos alternativos y footer; prueba negativa insertando mentalmente un
-   descargo típico para confirmar que la regla lo detectaría.
+   descargo típico para confirmar que la regla lo detectaría. Para archivos, inspecciona el renderizado
+   final, propiedades internas y personalizadas, XMP, notas, comentarios, revisiones, contenido oculto,
+   capas y adjuntos según el formato. No borres credenciales obligatorias ni metas de accesibilidad necesarias;
+   registra cualquier limitación fuera de la pieza. Verifica la copia guardada cuando puedas. No declares
+   ausencia de metadatos técnicos o una clasificación de detector de IA sin evidencia.
 5. Resultado por requisito: PASS, PARTIAL, FAIL, NOT_TESTED, NOT_VERIFIABLE o NOT_APPLICABLE_JUSTIFIED.
 6. Severidad: P0 rastro interno o dato sensible expuesto; P1 cualquier categoría C1–C8 presente o
    información necesaria perdida; P2 transición rota o metadato degradado; P3 detalle formal.
    Separa oportunidades de mejora (OI) de no conformidades.
 7. Corrige toda no conformidad segura, repite las pruebas afectadas y reaudita.
 8. Alineación verificada = 100 × Σ(peso × fracción conforme) / Σ(pesos aplicables), con pesos crítica 5
-   (REQ-01 a REQ-09, REQ-14, REQ-16), mayor 3 (REQ-10 a REQ-13, REQ-15). Una cifra decimal; nunca redondees
+   (REQ-01 a REQ-09, REQ-14, REQ-16, REQ-17), mayor 3 (REQ-10 a REQ-13, REQ-15). Una cifra decimal; nunca redondees
    a 100.
 9. Dictamen: ALINEADO_100_VERIFICADO solo si todos los REQ están en PASS, la matriz está completa y no hay
    hallazgos abiertos; si no, NO_ALINEADO_REQUIERE_CORRECCION, BLOQUEADO_POR_EVIDENCIA o
